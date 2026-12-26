@@ -1,0 +1,10 @@
+[[instances]]
+id = "kook-main"
+name = "KOOK"
+enabled = false
+
+[instances.config]
+token = ""
+ignore_bots = true
+request_timeout_seconds = 30
+max_upload_megabytes = 20
